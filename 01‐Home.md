@@ -15,4 +15,4 @@ This wiki documents:
 - [The Great EKS War](https://github.com/vbusnita/eks-ray-llm/wiki/02%E2%80%90The-Great-EKS-War)
 - [Current Progress](https://github.com/vbusnita/eks-ray-llm/wiki/03%E2%80%90Current-Progress)
 - [Roadmap & Training Plan](https://github.com/vbusnita/eks-ray-llm/wiki/04%E2%80%90Roadmap-&-Training-Plan)
-- [Key Resources](Resources)
+- [Key Resources](https://github.com/vbusnita/eks-ray-llm/wiki/05%E2%80%90Resources-&-References)
