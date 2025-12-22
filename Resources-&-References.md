@@ -5,4 +5,4 @@
 - vLLM + Ray Serve: https://docs.vllm.ai/serving/ray_serve.html
 - My X Thread:
 
-<img width="681" alt="Screenshot 2025-12-21 at 21 47 54" src="https://github.com/user-attachments/assets/0d44d5ca-e693-4256-8616-413222e67762" />
+<img width="300" alt="Screenshot 2025-12-21 at 21 47 54" src="https://github.com/user-attachments/assets/0d44d5ca-e693-4256-8616-413222e67762" />
