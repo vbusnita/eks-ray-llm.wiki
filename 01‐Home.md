@@ -12,7 +12,7 @@ This wiki documents:
 - Milestones & lessons learned
 
 **Quick Links**
-- [The Great EKS War](The-Great-EKS-War)
+- [The Great EKS War](05-The-Great-EKS-War)
 - [Current Progress](Current-Progress)
 - [Roadmap & Training Plan](Roadmap)
 - [Key Resources](Resources)
