@@ -11,7 +11,7 @@ The multi-day battle to turn a working `eksctl` cluster into pure Terraform.
 
 **Victory Screenshot**
 
-<img width="1586" height="968" alt="Screenshot 2025-12-21 at 20 29 26" src="https://github.com/user-attachments/assets/94e4b18d-6814-4f10-8ae0-f62ac3f49c12" />
+<img width="800" alt="Screenshot 2025-12-21 at 20 29 26" src="https://github.com/user-attachments/assets/94e4b18d-6814-4f10-8ae0-f62ac3f49c12" />
 
 **Shoutouts**
 - @grok — pair-programming legend
