@@ -17,6 +17,5 @@ The multi-day battle to turn a working `eksctl` cluster into pure Terraform.
 
 **Shoutouts**
 - @grok — pair-programming legend
-- My family — for patience during neglected duties ❤️
 
 Never forget: December 21, 2025.
