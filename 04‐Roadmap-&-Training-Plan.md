@@ -1,7 +1,5 @@
 # Roadmap & Personal Training Plan
 
-**Goal**: Become an elite AI infra engineer — strong xAI hire candidate.
-
 **Phase 1: Master the Current Stack** (Done 🎉)
 - EKS via Terraform
 - KubeRay + RayCluster
